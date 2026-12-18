@@ -1,5 +1,10 @@
 <?php
 require_once __DIR__ . "/../model/database.php";
+require_once __DIR__ . '/../auth/session.php';
+if (!is_logged_in()) {
+    header('Location: ../auth/loginForm.php');
+    exit;
+}
 
 class Buku
 {

@@ -1,5 +1,9 @@
 <?php
+require_once __DIR__ . '/../auth/session.php';
+require_login('../auth/loginForm.php');
 require_once __DIR__ . "/../controller/buku.php";
+
+
 
 $bukuObj = new Buku();
 $id = $_GET['id'] ?? null;

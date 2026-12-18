@@ -1,6 +1,10 @@
 <!-- LOGIC DELETE DATA -->
  <?php
+ require_once __DIR__ . '/../auth/session.php';
+require_login('../auth/loginForm.php');
  require_once __DIR__ . "/../controller/buku.php";
+
+
  $buku = new Buku();
 
  if(isset($_POST['id'])){

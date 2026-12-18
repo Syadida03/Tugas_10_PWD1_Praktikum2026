@@ -42,9 +42,9 @@ class Database
             }
             $sql = substr($sql, 0, -5);
         }
-
         $this->query .= $sql;
         return $this;
+        
     }
 
     // method untuk eksekusi query SELECT
@@ -116,5 +116,11 @@ class Database
         }
         return false;
     }
+
+        public function getConnection()
+    {
+        return $this->mysqli;
+    }
+
 }
 ?>
